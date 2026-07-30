@@ -1,0 +1,61 @@
+[
+    
+{
+    "id": "prod1",
+    "category" : "Electronics",
+    "name" : "Headphones",
+    "price" : 99,
+    "image" : "headphone.jpg"
+},
+
+{
+    "id" : "prod2",
+    "category" : "Clothes",
+    "name" : "Jacket",
+    "price" : 200,
+    "image" : "jacket.jpg"
+
+},
+{
+    "id": "prod3",
+    "category" : "Shoes",
+    "name" : "Sneaker",
+    "price" : 120,
+    "image" : "sneaker.jpg"
+
+},
+{
+    "id": "prod4",
+    "category" : "Perfuems",
+    "name" : "Ivory",
+    "price" : 150,
+    "image" : "perfume.jpg"
+
+},
+{
+    "id": "prod5",
+    "category" : "Body Spray",
+    "name" : "Foog",
+    "price" : 80,
+    "image" : "foog.jpg"
+
+},
+{
+    "id": "prod6",
+    "category" : "Clothes",
+    "name" : "Shirt",
+    "price" : 50,
+    "image" : "shirt.jpg"
+
+},
+{
+    "id": "prod7",
+    "category" : "Shoes",
+    "name" : "Boots",
+    "price" : 30,
+    "image" : "boots.jpg"
+
+}
+
+
+]
